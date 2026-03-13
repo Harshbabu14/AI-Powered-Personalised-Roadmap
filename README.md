@@ -92,10 +92,10 @@ streamlit run streamlit_app.py
 This repo is ready for Streamlit Community Cloud deployment.
 
 1. Push the repo to GitHub.
-2. Open Streamlit Community Cloud and choose `New app`.
-3. Select this repository: `Ansh8905/AI-POWERED-ROADMAP`
-4. Set the main file path to `streamlit_app.py`
-5. Add secrets if you want live LLM responses:
+2. Open Streamlit Community Cloud and choose `Create app`.
+3. Select this repository: `Harshbabu14/AI-Powered-Personalised-Roadmap`
+4. Set the branch to `main` and the main file path to `streamlit_app.py`.
+5. In app settings, paste the secrets from `.streamlit/secrets.toml.example` if you want live LLM responses:
 
 ```toml
 OPENAI_API_KEY="your_key_here"
@@ -108,7 +108,7 @@ If no OpenAI key is provided, the app still works with the built-in fallback roa
 
 ## Environment Variables
 
-Create `server/.env` from [server/.env.example](/c:/Users/ASUS-PC/Desktop/AI%20ROADMAP%20PROJECT/server/.env.example).
+Create `server/.env` from `server/.env.example` when running the Express API locally.
 
 ```env
 PORT=5000
@@ -117,7 +117,9 @@ OPENAI_API_KEY=your_key_here
 OPENAI_MODEL=gpt-4.1-mini
 ```
 
-If `OPENAI_API_KEY` is empty, the server uses the built-in fallback roadmap generator so the project still works locally.
+For Streamlit Community Cloud, use app secrets instead of `server/.env`.
+
+If `OPENAI_API_KEY` is empty, both the Express server and the Streamlit app fall back to the built-in roadmap generator so the project still works.
 
 ## API
 
@@ -177,8 +179,8 @@ Response body:
 
 ## Example Prompt
 
-See [examples/prompt-template.md](/c:/Users/ASUS-PC/Desktop/AI%20ROADMAP%20PROJECT/examples/prompt-template.md).
+See `examples/prompt-template.md`.
 
 ## Example JSON Output
 
-See [examples/example-output.json](/c:/Users/ASUS-PC/Desktop/AI%20ROADMAP%20PROJECT/examples/example-output.json).
+See `examples/example-output.json`.
